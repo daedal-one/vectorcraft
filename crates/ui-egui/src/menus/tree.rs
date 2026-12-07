@@ -839,7 +839,6 @@ fn built_in_tree(english_names: bool, listed: &Listed) -> Vec<(&'static str, Vec
             vec![
                 c("Search Commands…", "help.commandPalette"),
                 Sep,
-                c("Join Our Discord", "help.discord"),
                 c("ArtCraft Website", "help.website"),
                 c("VectorCraft on getartcraft.com", "help.appPage"),
                 c("VectorCraft on GitHub", "help.github"),
@@ -848,7 +847,6 @@ fn built_in_tree(english_names: bool, listed: &Listed) -> Vec<(&'static str, Vec
                 c("Safe Mode…", "help.safeMode"),
                 c("Copy Troubleshooting Info", "help.copyTroubleshootingInfo"),
                 Sep,
-                c("Check for Updates…", "help.checkForUpdates"),
                 c("About VectorCraft", "help.about").role(ItemRole::About).platforms(not_mac()),
             ],
         ),
