@@ -10,62 +10,62 @@ license = "MIT OR Apache-2.0"
 rust-version = "1.95"
 
 [workspace.dependencies]
-craft-cms = { git = "https://github.com/daedal-one/craft-libs", rev = "b8b38c565f7486e77a107cfd4cc8f34534831f04" }
-craft-pdf = { git = "https://github.com/daedal-one/craft-libs", rev = "b8b38c565f7486e77a107cfd4cc8f34534831f04", default-features = false, features = ["interpret", "write"] }
-craft-docpath = { version = "0.1.0", git = "https://github.com/daedal-one/craft-libs", rev = "b8b38c565f7486e77a107cfd4cc8f34534831f04" }
-craft-proof = { git = "https://github.com/daedal-one/craft-libs", rev = "b8b38c565f7486e77a107cfd4cc8f34534831f04" }
+craft-cms = { git = "https://github.com/daedal-one/craft-libs", rev = "b7a718d53737752559b532356eacbc93e189af05" }
+craft-pdf = { git = "https://github.com/daedal-one/craft-libs", rev = "b7a718d53737752559b532356eacbc93e189af05", default-features = false, features = ["interpret", "write"] }
+craft-docpath = { version = "0.1.0", git = "https://github.com/daedal-one/craft-libs", rev = "b7a718d53737752559b532356eacbc93e189af05" }
+craft-proof = { git = "https://github.com/daedal-one/craft-libs", rev = "b7a718d53737752559b532356eacbc93e189af05" }
 # Language packs: the Craft apps' shared font store installs them (#4936).
-craft-font-store = { git = "https://github.com/daedal-one/craft-libs", rev = "b8b38c565f7486e77a107cfd4cc8f34534831f04" }
-craft-font-catalog = { git = "https://github.com/daedal-one/craft-libs", rev = "b8b38c565f7486e77a107cfd4cc8f34534831f04" }
+craft-font-store = { git = "https://github.com/daedal-one/craft-libs", rev = "b7a718d53737752559b532356eacbc93e189af05" }
+craft-font-catalog = { git = "https://github.com/daedal-one/craft-libs", rev = "b7a718d53737752559b532356eacbc93e189af05" }
 # The `.vectorcraft` envelope: its members, version, embedded images and the data after the JSON.
-craft-vectorcraft-format = { git = "https://github.com/daedal-one/craft-libs", rev = "b8b38c565f7486e77a107cfd4cc8f34534831f04" }
-craft-gzip = { git = "https://github.com/daedal-one/craft-libs", rev = "b8b38c565f7486e77a107cfd4cc8f34534831f04" }
+craft-vectorcraft-format = { git = "https://github.com/daedal-one/craft-libs", rev = "b7a718d53737752559b532356eacbc93e189af05" }
+craft-gzip = { git = "https://github.com/daedal-one/craft-libs", rev = "b7a718d53737752559b532356eacbc93e189af05" }
 # `.pcraft` documents: their manifest, full-size composite, preview, layer pixels and ICC profile.
-craft-doc = { git = "https://github.com/daedal-one/craft-libs", rev = "b8b38c565f7486e77a107cfd4cc8f34534831f04", features = ["pcraft-pixels"] }
+craft-doc = { git = "https://github.com/daedal-one/craft-libs", rev = "b7a718d53737752559b532356eacbc93e189af05", features = ["pcraft-pixels"] }
 # Native Affinity documents (craft-libs#914).
-craft-affinity = { git = "https://github.com/daedal-one/craft-libs", rev = "b8b38c565f7486e77a107cfd4cc8f34534831f04" }
+craft-affinity = { git = "https://github.com/daedal-one/craft-libs", rev = "b7a718d53737752559b532356eacbc93e189af05" }
 # Bounded CDR (v1-v27) and CMX (32-bit) reader (craft-libs#778).
-craft-cdr = { git = "https://github.com/daedal-one/craft-libs", rev = "b8b38c565f7486e77a107cfd4cc8f34534831f04" }
+craft-cdr = { git = "https://github.com/daedal-one/craft-libs", rev = "b7a718d53737752559b532356eacbc93e189af05" }
 # SVG parsing, limits, SVGZ and writer (craft-libs#778).
-craft-svg = { git = "https://github.com/daedal-one/craft-libs", rev = "b8b38c565f7486e77a107cfd4cc8f34534831f04", features = ["tree"] }
-craft-mime = { git = "https://github.com/daedal-one/craft-libs", rev = "b8b38c565f7486e77a107cfd4cc8f34534831f04" }
+craft-svg = { git = "https://github.com/daedal-one/craft-libs", rev = "b7a718d53737752559b532356eacbc93e189af05", features = ["tree"] }
+craft-mime = { git = "https://github.com/daedal-one/craft-libs", rev = "b7a718d53737752559b532356eacbc93e189af05" }
 # Digits typed in any script in numeric fields (`vectorcraft_doc::units`).
-craft-i18n = { git = "https://github.com/daedal-one/craft-libs", rev = "b8b38c565f7486e77a107cfd4cc8f34534831f04" }
+craft-i18n = { git = "https://github.com/daedal-one/craft-libs", rev = "b7a718d53737752559b532356eacbc93e189af05" }
 # EPS container, previews, ASCII85 and DSC comments (craft-libs#778).
-craft-eps = { git = "https://github.com/daedal-one/craft-libs", rev = "b8b38c565f7486e77a107cfd4cc8f34534831f04" }
+craft-eps = { git = "https://github.com/daedal-one/craft-libs", rev = "b7a718d53737752559b532356eacbc93e189af05" }
 # DXF tags, reader and writer (craft-libs#778, #926, #927).
-craft-plotter = { git = "https://github.com/daedal-one/craft-libs", rev = "b8b38c565f7486e77a107cfd4cc8f34534831f04" }
-craft-dxf = { git = "https://github.com/daedal-one/craft-libs", rev = "b8b38c565f7486e77a107cfd4cc8f34534831f04" }
+craft-plotter = { git = "https://github.com/daedal-one/craft-libs", rev = "b7a718d53737752559b532356eacbc93e189af05" }
+craft-dxf = { git = "https://github.com/daedal-one/craft-libs", rev = "b7a718d53737752559b532356eacbc93e189af05" }
 # DWG to DXF bytes, in a child process on desktop builds (acadrust 0.6.6, MPL-2.0, unmodified).
-craft-dwg = { git = "https://github.com/daedal-one/craft-libs", rev = "b8b38c565f7486e77a107cfd4cc8f34534831f04" }
+craft-dwg = { git = "https://github.com/daedal-one/craft-libs", rev = "b7a718d53737752559b532356eacbc93e189af05" }
 # The DWG reader and writer craft-dwg uses, at the rev craft-libs pins (its Cargo.toml). Tests only: it writes the
 # R12, R13 and R14 DWG files that craft-dwg's writer, 2000 and later, does not.
 acadrust = { git = "https://github.com/storytold/acadrust.git", rev = "468b9d8e317755209020d5d3f2f1c8a76210c47f" }
 # WMF, EMF and EMF+ reader (craft-libs#778).
-craft-metafile = { git = "https://github.com/daedal-one/craft-libs", rev = "b8b38c565f7486e77a107cfd4cc8f34534831f04" }
-craft-xml = { git = "https://github.com/daedal-one/craft-libs", rev = "b8b38c565f7486e77a107cfd4cc8f34534831f04" }
-craft-image-codecs = { git = "https://github.com/daedal-one/craft-libs", rev = "b8b38c565f7486e77a107cfd4cc8f34534831f04" }
-craft-gif = { git = "https://github.com/daedal-one/craft-libs", rev = "b8b38c565f7486e77a107cfd4cc8f34534831f04" }
-craft-tiff = { git = "https://github.com/daedal-one/craft-libs", rev = "b8b38c565f7486e77a107cfd4cc8f34534831f04" }
-craft-ps = { git = "https://github.com/daedal-one/craft-libs", rev = "b8b38c565f7486e77a107cfd4cc8f34534831f04", default-features = false, features = ["read", "write"] }
-craft-psd = { git = "https://github.com/daedal-one/craft-libs", rev = "b8b38c565f7486e77a107cfd4cc8f34534831f04" }
-craft-stream-codecs = { git = "https://github.com/daedal-one/craft-libs", rev = "b8b38c565f7486e77a107cfd4cc8f34534831f04" }
-craft-jxl = { git = "https://github.com/daedal-one/craft-libs", rev = "b8b38c565f7486e77a107cfd4cc8f34534831f04" }
-craft-codepage = { git = "https://github.com/daedal-one/craft-libs", rev = "b8b38c565f7486e77a107cfd4cc8f34534831f04" }
+craft-metafile = { git = "https://github.com/daedal-one/craft-libs", rev = "b7a718d53737752559b532356eacbc93e189af05" }
+craft-xml = { git = "https://github.com/daedal-one/craft-libs", rev = "b7a718d53737752559b532356eacbc93e189af05" }
+craft-image-codecs = { git = "https://github.com/daedal-one/craft-libs", rev = "b7a718d53737752559b532356eacbc93e189af05" }
+craft-gif = { git = "https://github.com/daedal-one/craft-libs", rev = "b7a718d53737752559b532356eacbc93e189af05" }
+craft-tiff = { git = "https://github.com/daedal-one/craft-libs", rev = "b7a718d53737752559b532356eacbc93e189af05" }
+craft-ps = { git = "https://github.com/daedal-one/craft-libs", rev = "b7a718d53737752559b532356eacbc93e189af05", default-features = false, features = ["read", "write"] }
+craft-psd = { git = "https://github.com/daedal-one/craft-libs", rev = "b7a718d53737752559b532356eacbc93e189af05" }
+craft-stream-codecs = { git = "https://github.com/daedal-one/craft-libs", rev = "b7a718d53737752559b532356eacbc93e189af05" }
+craft-jxl = { git = "https://github.com/daedal-one/craft-libs", rev = "b7a718d53737752559b532356eacbc93e189af05" }
+craft-codepage = { git = "https://github.com/daedal-one/craft-libs", rev = "b7a718d53737752559b532356eacbc93e189af05" }
 # The metallic-roughness BRDF and environment light the 3D effects' Roughness and Metallic shade with.
-craft-pbr = { git = "https://github.com/daedal-one/craft-libs", rev = "b8b38c565f7486e77a107cfd4cc8f34534831f04" }
+craft-pbr = { git = "https://github.com/daedal-one/craft-libs", rev = "b7a718d53737752559b532356eacbc93e189af05" }
 # The CPU rasterizer that draws a 3D effect's Render Settings › Rendered image: depth-buffered triangles, shadow maps.
-craft-raster3d = { git = "https://github.com/daedal-one/craft-libs", rev = "b8b38c565f7486e77a107cfd4cc8f34534831f04" }
+craft-raster3d = { git = "https://github.com/daedal-one/craft-libs", rev = "b7a718d53737752559b532356eacbc93e189af05" }
 # The framework facade (`craft::ui`, `craft::settings`, `craft::platform`, ...). No default features: each crate names
 # the members it imports.
-craft = { git = "https://github.com/daedal-one/craft-libs", rev = "b8b38c565f7486e77a107cfd4cc8f34534831f04" }
+craft = { git = "https://github.com/daedal-one/craft-libs", rev = "b7a718d53737752559b532356eacbc93e189af05" }
 # Below the egui layer, so not through the facade: the colour harmony rules and their settings (craft-color-ui
 # without its `ui` feature), the colour type they work in, and the craft-fonts tables the text crate's build writes.
-craft-color-ui = { git = "https://github.com/daedal-one/craft-libs", rev = "b8b38c565f7486e77a107cfd4cc8f34534831f04" }
-craft-theme = { git = "https://github.com/daedal-one/craft-libs", rev = "b8b38c565f7486e77a107cfd4cc8f34534831f04" }
-craft-fonts-build = { git = "https://github.com/daedal-one/craft-libs", rev = "b8b38c565f7486e77a107cfd4cc8f34534831f04" }
+craft-color-ui = { git = "https://github.com/daedal-one/craft-libs", rev = "b7a718d53737752559b532356eacbc93e189af05" }
+craft-theme = { git = "https://github.com/daedal-one/craft-libs", rev = "b7a718d53737752559b532356eacbc93e189af05" }
+craft-fonts-build = { git = "https://github.com/daedal-one/craft-libs", rev = "b7a718d53737752559b532356eacbc93e189af05" }
 # Nightly profile isolation, launch protocol, and security fence.
-craft-nightly = { git = "https://github.com/daedal-one/craft-libs", rev = "b8b38c565f7486e77a107cfd4cc8f34534831f04" }
+craft-nightly = { git = "https://github.com/daedal-one/craft-libs", rev = "b7a718d53737752559b532356eacbc93e189af05" }
 # internal
 vectorcraft-geom = { path = "crates/geom" }
 vectorcraft-color = { path = "crates/color" }
@@ -212,15 +212,15 @@ inherits = "release"
 codegen-units = 16
 
 [patch.crates-io]
-hayro-syntax = { git = "https://github.com/daedal-one/craft-libs", rev = "b8b38c565f7486e77a107cfd4cc8f34534831f04" }
-hayro-interpret = { git = "https://github.com/daedal-one/craft-libs", rev = "b8b38c565f7486e77a107cfd4cc8f34534831f04" }
-hayro-jbig2 = { git = "https://github.com/daedal-one/craft-libs", rev = "b8b38c565f7486e77a107cfd4cc8f34534831f04" }
-hayro-cmap = { git = "https://github.com/daedal-one/craft-libs", rev = "b8b38c565f7486e77a107cfd4cc8f34534831f04" }
-hayro-postscript = { git = "https://github.com/daedal-one/craft-libs", rev = "b8b38c565f7486e77a107cfd4cc8f34534831f04" }
-krilla = { git = "https://github.com/daedal-one/craft-libs", rev = "b8b38c565f7486e77a107cfd4cc8f34534831f04" }
-linesweeper = { git = "https://github.com/daedal-one/craft-libs", rev = "b8b38c565f7486e77a107cfd4cc8f34534831f04" }
+hayro-syntax = { git = "https://github.com/daedal-one/craft-libs", rev = "b7a718d53737752559b532356eacbc93e189af05" }
+hayro-interpret = { git = "https://github.com/daedal-one/craft-libs", rev = "b7a718d53737752559b532356eacbc93e189af05" }
+hayro-jbig2 = { git = "https://github.com/daedal-one/craft-libs", rev = "b7a718d53737752559b532356eacbc93e189af05" }
+hayro-cmap = { git = "https://github.com/daedal-one/craft-libs", rev = "b7a718d53737752559b532356eacbc93e189af05" }
+hayro-postscript = { git = "https://github.com/daedal-one/craft-libs", rev = "b7a718d53737752559b532356eacbc93e189af05" }
+krilla = { git = "https://github.com/daedal-one/craft-libs", rev = "b7a718d53737752559b532356eacbc93e189af05" }
+linesweeper = { git = "https://github.com/daedal-one/craft-libs", rev = "b7a718d53737752559b532356eacbc93e189af05" }
 # skrifa 0.44 (epaint, glifo, usvg) with the automatic hinter's long blue-zone exit (craft-libs vendor/skrifa).
-skrifa = { git = "https://github.com/daedal-one/craft-libs", rev = "b8b38c565f7486e77a107cfd4cc8f34534831f04" }
+skrifa = { git = "https://github.com/daedal-one/craft-libs", rev = "b7a718d53737752559b532356eacbc93e189af05" }
 ecolor = { git = "https://github.com/daedal-one/egui.git", rev = "af7ccc2e391b5c3a689b562f1689897710a24137" }
 emath = { git = "https://github.com/daedal-one/egui.git", rev = "af7ccc2e391b5c3a689b562f1689897710a24137" }
 epaint = { git = "https://github.com/daedal-one/egui.git", rev = "af7ccc2e391b5c3a689b562f1689897710a24137" }

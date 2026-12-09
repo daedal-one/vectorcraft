@@ -28,7 +28,7 @@ egui_extras = { workspace = true }
 # `wgpu` pulls egui-wgpu's defaults: WebGPU plus the WebGL2 fallback.
 eframe = { workspace = true, features = ["default_fonts", "wgpu", "accesskit"] }
 # The page command API (storytold/craft-libs#413): the request plumbing behind window.vectorcraft.
-craft-web-api = { git = "https://github.com/daedal-one/craft-libs", rev = "b8b38c565f7486e77a107cfd4cc8f34534831f04", version = "0.1.0" }
+craft-web-api = { git = "https://github.com/daedal-one/craft-libs", rev = "b7a718d53737752559b532356eacbc93e189af05", version = "0.1.0" }
 
 wasm-bindgen = "0.2"
 serde_json = { workspace = true }
