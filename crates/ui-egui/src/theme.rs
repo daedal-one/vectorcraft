@@ -117,6 +117,9 @@ fn theme_id(id: &str) -> ThemeId {
 /// brightness levels decide light or dark, never the system) and the accent seed. Classic keeps its
 /// own blue and Modern's coral is in its theme files, so both return no seed there.
 pub fn root_theme(prefs: &Prefs) -> (ThemeId, ModeChoice, Option<Rgba>) {
+    if craft::theme::cosmic_config::is_cosmic_available() {
+        return (theme_id("craft.cosmic"), ModeChoice::System, None);
+    }
     let brightness = Brightness::parse(&prefs.ui_brightness).unwrap_or_default();
     let accent = Accent::parse(&prefs.ui_accent).unwrap_or_default();
     let scheme = Scheme::parse(&prefs.ui_color_scheme).unwrap_or_default();
